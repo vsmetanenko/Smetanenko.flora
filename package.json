@@ -1,0 +1,34 @@
+{
+  "name": "flora",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/Smetanenko.flora/",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vsmetanenko/Smetanenko.flora"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vsmetanenko/Smetanenko.flora/issues"
+  },
+  "homepage": "https://github.com/vsmetanenko/Smetanenko.flora#",
+  "dependencies": {},
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "glob": "^13.0.6",
+    "json-server": "^0.17.4",
+    "postcss-sort-media-queries": "^6.5.0",
+    "vite": "^8.0.8",
+    "vite-plugin-full-reload": "^1.2.0",
+    "vite-plugin-html-inject": "^1.1.2"
+  }
+}

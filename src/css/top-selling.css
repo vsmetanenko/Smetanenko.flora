@@ -1,0 +1,137 @@
+.top-selling-section .container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.top-selling-section .title {
+    font-size: 32px;
+    width: 100%;
+}
+
+.top-selling-section .gallery-container {
+    padding-bottom: 21px;
+}
+
+.top-selling-section .gallery-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.top-selling-section .gallery-item.tablet {
+    display: none;
+}
+.top-selling-section .gallery-item.desktop {
+    display: none;
+}
+
+.top-selling-section .image {
+    height: 320px;
+    object-fit: cover;
+    border-radius: 32px;
+}
+
+.top-selling-section .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.top-selling-section .flower-title {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    letter-spacing: 0em;
+    line-height: 1.5;
+}
+
+.top-selling-section .flower-text {
+    font-size: 14px;
+}
+
+.top-selling-section .price {
+    margin-top: 8px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.top-selling-section .gallery-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.top-selling-section .dots {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.top-selling-section .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--black);
+    opacity: 0.2;
+}
+
+.top-selling-section .dot.active {
+    opacity: 1;
+}
+
+.top-selling-section .arrows {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.top-selling-section .arrow {
+    padding: 12px;
+}
+
+.top-selling-section .arrow {
+    fill: var(--black);
+}
+
+
+@media (min-width: 768px) {
+    
+    .top-selling-section .gallery-item.tablet {
+        display: flex;
+    }
+    .top-selling-section .gallery-item {
+        width: 340px;
+
+    }
+    .top-selling-section .gallery-container {
+        display: flex;
+        flex-direction: row;
+        gap: 24px;
+    }
+    .top-selling-section .image {
+        max-width: unset;
+        width: 100%;
+    }
+}
+
+@media (min-width: 1440px) {
+    .top-selling-section .title {
+        font-size: 48px;
+    }
+    .top-selling-section .gallery-item.desktop {
+        display: flex;
+    }
+    .top-selling-section .gallery-item {
+        width: 405px;
+    }
+    .top-selling-section .gallery-container {
+        gap: 32px;
+    }
+}

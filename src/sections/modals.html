@@ -1,0 +1,41 @@
+<div class="backdrop" id="bouquet-modal-backdrop">
+  <div class="modal" id="bouquet-modal" role="dialog" aria-modal="true" aria-label="Bouquet details">
+    <button class="modal-close-btn" type="button" id="bouquet-modal-close" aria-label="Close modal">
+      <svg width="24" height="24">
+        <use href="./images/icons.svg#icon-x-close"></use>
+      </svg>
+    </button>
+    <div class="modal-bouquet-content" id="modal-bouquet-content">
+    </div>
+  </div>
+</div>
+
+<div class="backdrop" id="order-modal-backdrop">
+  <div class="modal modal-order" id="order-modal" role="dialog" aria-modal="true" aria-label="Order form">
+    <button class="modal-close-btn" type="button" id="order-modal-close" aria-label="Close modal">
+      <svg width="24" height="24">
+        <use href="./images/icons.svg#icon-x-close"></use>
+      </svg>
+    </button>
+    <h2 class="modal-title">Order</h2>
+    <form class="order-form" id="order-form" novalidate>
+      <div class="form-field">
+        <label for="order-name">Name*</label>
+        <input type="text" id="order-name" name="name" placeholder="Ann" required />
+      </div>
+      <div class="form-field">
+        <label for="order-phone">Phone*</label>
+        <input type="tel" id="order-phone" name="phone" placeholder="+1 (555) 123-4567" required />
+      </div>
+      <div class="form-field">
+        <label for="order-address">Adress</label>
+        <input type="text" id="order-address" name="address" placeholder="456 Floral Ave, Sydney NSW 2000 AU" />
+      </div>
+      <div class="form-field">
+        <label for="order-message">Message</label>
+        <textarea id="order-message" name="message" placeholder="Type your message..."></textarea>
+      </div>
+      <button class="button animated-button" type="submit">Go to Checkout!</button>
+    </form>
+  </div>
+</div>
